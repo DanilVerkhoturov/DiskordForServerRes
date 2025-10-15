@@ -2,10 +2,10 @@ import discord
 from discord.ext import commands
 from discord.ui import Modal, TextInput, View, Select, Button
 
-TOKEN = 'MTM5MjQ4Nzc4MDEwOTUyMDkxNg.GeBTe9._QbVAu4Rj_QmfI3ebgamVve2Bu5Ynh-8wG5F-o'
-APPLICATION_CHANNEL_ID = 1392448404575223940
-BUTTON_CHANNEL_ID = 1392416085839708293 
-ROLE_ID_TO_GIVE = 1392408121347149834
+TOKEN = 'ваш_токен'
+APPLICATION_CHANNEL_ID = ваш_id_канала
+BUTTON_CHANNEL_ID = id_канала_для_формы 
+ROLE_ID_TO_GIVE = id_роли_выдаваемой на сервере
 
 intents = discord.Intents.default()
 intents.message_content = True
